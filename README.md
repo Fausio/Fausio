@@ -106,8 +106,11 @@ CI/CD pipelines with GitHub Actions and self-hosted runners deploying multiple a
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Fausio&show_icons=true&hide_border=true&theme=github_dark" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fausio&layout=compact&hide_border=true&theme=github_dark" />
+  <img src="https://streak-stats.demolab.com/?user=Fausio&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/0A66C2/Fausio" alt="Contribution chart" width="100%" />
 </p>
 
 ---
