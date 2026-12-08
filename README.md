@@ -6,8 +6,8 @@
 
 <p align="center">
   <a href="https://logicsystems.co.mz"><img src="https://img.shields.io/badge/Logic%20Systems-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/fausio-matsinhe"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:info@logicsystems.co.mz"><img src="https://img.shields.io/badge/Email-1B2A49?style=for-the-badge&logo=maildotru&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/f%C3%A1usio-matsinhe-34385a112/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:fausioluis@live.com"><img src="https://img.shields.io/badge/Email-1B2A49?style=for-the-badge&logo=maildotru&logoColor=white" /></a>
 </p>
 
 ---
