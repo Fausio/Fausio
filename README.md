@@ -1,6 +1,6 @@
 <h1 align="center">Fáusio Matsinhe</h1>
 <p align="center">
-  <b>Senior Software Engineer · Founder of Logic Systems · Director of Information Systems at Salutis</b><br/>
+  <b>Senior Software Engineer · Founder of Logic Systems</b><br/>
   Maputo, Mozambique 🇲🇿
 </p>
 
@@ -18,7 +18,6 @@ Software engineer with **~8 years of experience** designing and delivering busin
 I build custom software for organisations in **insurance, healthcare, education, agriculture and NGOs** — from multi-tenant SaaS platforms to offline-first apps for the field.
 
 - 🏢 Founder of **[Logic Systems](https://logicsystems.co.mz)** — custom software and SaaS products for Mozambican businesses
-- 🏥 Director of Information Systems (DSI) at **Salutis**
 - 🎓 Computer Science — **USTM**
 - 🎯 Currently deepening: automated testing & quality engineering in C#, CI/CD, AI agents for business workflows
 
